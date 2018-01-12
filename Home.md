@@ -1,0 +1,7 @@
+Welcome to the Coursera-solutions wiki!
+
+THIS IS A REPO WHERE YOU CAN GET COURSERA COURSE SOLUTIONS.
+
+CURRENTLY IT HAS MACHINE LEARNING-by ANDREW NG SOLUTIONS
+AND ALSO IT HAS MATLAB-by Mike Fitzpatrick and Akos Ledeczi.
+
